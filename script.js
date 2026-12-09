@@ -26,6 +26,7 @@ const HERO_POOL = {
         { text: "freja", image: "img/freja.webp", tier: 4 },
         { text: "genguch", image: "img/genji.webp", tier: 4 },
         { text: "hanzo", image: "img/hanzo.webp", tier: 1 },
+        { text: "hudson", image: "img/hudson.webp", tier: 1 },
         { text: "junkrat", image: "img/junkrat.webp", tier: 1 },
         { text: "cwel", image: "img/mei.webp", tier: 2 },
         { text: "netanyahu", image: "img/pharah.webp", tier: 16 },
